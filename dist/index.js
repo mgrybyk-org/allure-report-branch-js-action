@@ -37732,7 +37732,7 @@ __nccwpck_require__.a(module, async (__webpack_handle_async_dependencies__, __we
 
 
 const baseDir = 'allure-action';
-const allureRelease = '2.45.0';
+const allureRelease = '2.46.2';
 const allureCliDir = 'allure-cli';
 const allureArchiveName = 'allure-commandline.tgz';
 try {
