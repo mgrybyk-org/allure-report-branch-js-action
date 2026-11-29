@@ -5,6 +5,7 @@
     "target": "ES2024",
     "skipLibCheck": true,
     "noEmit": true,
+    "types": ["node"],
     /* Linting */
     "noImplicitAny": true,
     "strictPropertyInitialization": true,
